@@ -2,8 +2,9 @@ import React, { useState, useEffect, useRef } from 'react';
 import { createClient } from '@supabase/supabase-js';
 import { MessageSquare, Plus, X, Send, Loader2 } from 'lucide-react';
 
-const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL;
-const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY;
+const SUPABASE_URL = "https://bpfrnwdcuhtrhjqwsacm.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_2yQlnPB5HuDzmUg9Y5dkWg_sSLtCwLt";
+
 const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 export default function App() {
